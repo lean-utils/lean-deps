@@ -7,7 +7,7 @@ The import graph of a Lean package's sources, for agents and checks: a library (
 Require it in `lakefile.lean`, pinned by commit; each pinned commit carries a tag `pin/<sha12>` here:
 
 ```lean
-require «lean-deps» from git "https://github.com/rofrol/lean-deps" @ "<commit>"
+require «lean-deps» from git "https://github.com/lean-utils/lean-deps" @ "<commit>"
 ```
 
 Then, in the package's directory:
